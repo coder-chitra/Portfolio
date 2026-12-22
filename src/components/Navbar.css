@@ -1,0 +1,80 @@
+.navbar {
+    width: 60px;
+    height: 100vh;
+    background-color: var(--activity-bar-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    border-right: 1px solid var(--border-color);
+}
+
+.navbar-top,
+.navbar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-item {
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: color 0.2s, transform 0.2s;
+    padding: 10px;
+    border-left: 2px solid transparent;
+}
+
+.nav-item:hover {
+    color: var(--text-primary);
+    border-left-color: var(--text-primary);
+}
+
+.nav-item.active {
+    color: var(--text-primary);
+    border-left-color: var(--accent-blue);
+}
+
+.nav-item.social:hover {
+    color: var(--accent-blue);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        width: 100%;
+        height: 60px;
+        flex-direction: row;
+        bottom: 0;
+        top: auto;
+        border-right: none;
+        border-top: 1px solid var(--border-color);
+        padding: 0 20px;
+        justify-content: space-around;
+    }
+
+    .navbar-top {
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .navbar-bottom {
+        display: none;
+        /* Hide social links in bottom nav on mobile, maybe move to contact section or hamburger menu */
+    }
+
+    .nav-item {
+        border-left: none;
+        border-bottom: 2px solid transparent;
+    }
+
+    .nav-item:hover {
+        border-left: none;
+        border-bottom-color: var(--text-primary);
+    }
+}

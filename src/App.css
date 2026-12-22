@@ -1,0 +1,19 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 60px;
+  /* Width of the sidebar/navbar */
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding-bottom: 60px;
+    /* Space for bottom nav on mobile */
+  }
+}

@@ -1,0 +1,122 @@
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-primary);
+}
+
+.hero-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.hero-content {
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    background-color: var(--bg-secondary);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    max-width: 800px;
+    width: 100%;
+}
+
+.hero-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: var(--text-primary);
+}
+
+.hero-code-block {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.code-line {
+    margin-bottom: 5px;
+}
+
+.indent {
+    margin-left: 20px;
+}
+
+/* Syntax Highlighting */
+.keyword {
+    color: var(--accent-blue);
+}
+
+.variable {
+    color: var(--accent-blue);
+}
+
+.object {
+    color: var(--accent-yellow);
+}
+
+.property {
+    color: var(--accent-blue);
+}
+
+.string {
+    color: var(--accent-orange);
+}
+
+.boolean {
+    color: var(--accent-blue);
+}
+
+.function {
+    color: var(--accent-yellow);
+}
+
+.hero-cta {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--accent-blue);
+    color: white;
+    border: 1px solid var(--accent-blue);
+}
+
+.btn-primary:hover {
+    background-color: #4a8bc2;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--text-primary);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        font-size: 1rem;
+        padding: 20px;
+    }
+
+    .hero-title {
+        font-size: 1.2rem;
+    }
+}
