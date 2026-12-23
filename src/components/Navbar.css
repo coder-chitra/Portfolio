@@ -44,6 +44,26 @@
     color: var(--accent-blue);
 }
 
+.nav-item.social.github:hover {
+    border-color: #fff;
+    color: #fff;
+}
+
+.nav-item.social.linkedin:hover {
+    border-color: #0077b5;
+    color: #0077b5;
+}
+
+.nav-item.social.leetcode:hover {
+    border-color: #ffa116;
+    color: #ffa116;
+}
+
+.nav-item.social.email:hover {
+    border-color: var(--accent-green);
+    color: var(--accent-green);
+}
+
 @media (max-width: 768px) {
     .navbar {
         width: 100%;
