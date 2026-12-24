@@ -62,7 +62,12 @@ const Contact = () => {
         </div>
       </div>
       <footer className="footer">
-        <p>Designed & Built by Chitra Shinde</p>
+        <p>
+          Designed & Built by{" "}
+          <a href="https://www.linkedin.com/in/shinde-chitra/" target="_blank">
+            Chitra Shinde
+          </a>
+        </p>
       </footer>
     </section>
   );
