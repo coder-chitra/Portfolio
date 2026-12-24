@@ -83,6 +83,7 @@
     color: var(--text-primary);
     margin-bottom: 15px;
     margin-left:1rem;
+    /* room for bullets */
     line-height: 1.6;
 }
 
@@ -112,5 +113,29 @@
 
     .timeline-dot {
         left: 14px;
+    }
+}
+@media (max-width: 768px) {
+    .experience-section {
+        padding: 56px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .timeline::before {
+        left: 6px;
+    }
+
+    .timeline-item {
+        padding-left: 24px;
+    }
+
+    .timeline-dot {
+        left: 0;
+    }
+
+    .timeline-content {
+        padding: 16px;
+        overflow-wrap: anywhere;
     }
 }

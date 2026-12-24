@@ -94,3 +94,15 @@ a:hover {
   content: '/>';
   color: var(--text-secondary);
 }
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+}

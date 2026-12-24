@@ -10,14 +10,14 @@ const achievements = [
     organization: "Amdocs",
     date: "May 2025",
     description:
-      "Got into Top 50 in Natioal Level Contest and Achieved the Certificate of Excellance with goodies!",
+      "Got into Top 50 in National Level Contest and Achieved the Certificate of Excellence with goodies!",
     icon: <FaTrophy />,
   },
   {
     id: 2,
     title: "Naukri Campus Young Turks 2026",
     organization: "Naukri",
-    date: "OCt 2026",
+    date: "Oct 2026",
     description:
       "Certificate of Merit in Naukri Campus Young Turks 2026, for Scoring 95.06 percentile in Naukri Campus Young Turks 2026",
     icon: <FaCertificate />,

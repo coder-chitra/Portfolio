@@ -5,6 +5,8 @@
 
 .main-content {
   flex: 1;
+  min-width: 0;
+  /* lets the carousel shrink to the screen */
   margin-left: 60px;
   /* Width of the sidebar/navbar */
   padding: 20px;
@@ -13,7 +15,7 @@
 @media (max-width: 768px) {
   .main-content {
     margin-left: 0;
-    padding-bottom: 60px;
+    padding: 0 0 calc(60px + env(safe-area-inset-bottom));
     /* Space for bottom nav on mobile */
   }
 }

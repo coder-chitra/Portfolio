@@ -98,3 +98,16 @@
         border-bottom-color: var(--text-primary);
     }
 }
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 8px env(safe-area-inset-bottom);
+        height: calc(60px + env(safe-area-inset-bottom));
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-top {
+        gap: 0;
+    }
+}

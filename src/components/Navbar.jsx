@@ -70,7 +70,7 @@ const Navbar = () => {
 
       <div className="navbar-bottom">
         <a
-          href="https://github.com"
+          href="https://github.com/coder-chitra"
           target="_blank"
           rel="noopener noreferrer"
           className="nav-item social github"
@@ -79,7 +79,7 @@ const Navbar = () => {
           <FaGithub size={24} />
         </a>
         <a
-          href="https://linkedin.com"
+          href="https://www.linkedin.com/in/shinde-chitra/"
           target="_blank"
           rel="noopener noreferrer"
           className="nav-item social linkedin"
@@ -88,7 +88,7 @@ const Navbar = () => {
           <FaLinkedin size={24} />
         </a>
         <a
-          href="https://leetcode.com"
+          href="https://leetcode.com/u/chitra_shinde/"
           target="_blank"
           rel="noopener noreferrer"
           className="nav-item social leetcode"

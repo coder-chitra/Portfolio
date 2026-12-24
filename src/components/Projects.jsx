@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Slider from "react-slick";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 import "slick-carousel/slick/slick.css";
@@ -14,7 +14,7 @@ const projects = [
     tech: ["Python", "Google-OR Tools", "CP-SAT", "AWS"],
     github: "https://github.com/coder-chitra/WedOpt",
     demo: "https://bit.ly/4DcsQUA",
-    image: "https://via.placeholder.com/600x400/1e1e1e/d4d4d4?text=WedOps",
+    image: "/wedops.svg",
     date: "2026-12",
   },
   {
@@ -23,9 +23,8 @@ const projects = [
     description: "Cognizant Training Project of Selenium Automation using Java",
     tech: ["Java Selenium", "TestNG", "Cucumber", "POM"],
     github: "https://github.com/coder-chitra/TravelCostCalculation",
-    demo: "(Platform Used): https://booking.com",
-    image:
-      "https://via.placeholder.com/600x400/1e1e1e/d4d4d4?text=Booking+Automation",
+    demo: "",
+    image: "/booking.svg",
     date: "2026-03",
   },
   {
@@ -35,7 +34,7 @@ const projects = [
     tech: ["HTML5", "CSS3"],
     github: "https://github.com/coder-chitra/SpotifyClone",
     demo: "https://coder-chitra.github.io/SpotifyClone/",
-    image: "https://via.placeholder.com/600x400/1e1e1e/d4d4d4?text=Spotify",
+    image: "/spotify.svg",
     date: "2024-11",
   },
   {
@@ -45,37 +44,35 @@ const projects = [
       "My personal portfolio website showcasing my skills and projects.",
     tech: ["React", "Framer Motion", "CSS"],
     github: "https://github.com/coder-chitra/Portfolio",
-    demo: "https://demo.com",
-    image: "https://via.placeholder.com/600x400/1e1e1e/d4d4d4?text=Portfolio",
+    demo: "https://www.csmkdir.duckdns.org/",
+    image: "/portfolio.svg",
     date: "2026-12",
   },
 ].sort((a, b) => new Date(b.date) - new Date(a.date)); // Sort chronologically descending
 
+// react-slick's "responsive" option only reacts to resizes, not the first load,
+// so work out the number of cards ourselves.
+const getSlides = () =>
+  window.innerWidth <= 600 ? 1 : window.innerWidth <= 1024 ? 2 : 3;
+
 const Projects = () => {
+  const [slides, setSlides] = useState(getSlides);
+
+  useEffect(() => {
+    const onResize = () => setSlides(getSlides());
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+
   const settings = {
     dots: true,
     infinite: true,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: slides,
     slidesToScroll: 1,
     autoplay: true,
     autoplaySpeed: 3000,
-    responsive: [
-      {
-        breakpoint: 1024,
-        settings: {
-          slidesToShow: 2,
-          slidesToScroll: 1,
-        },
-      },
-      {
-        breakpoint: 600,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        },
-      },
-    ],
+    arrows: slides === 3,
   };
 
   return (
@@ -83,7 +80,7 @@ const Projects = () => {
       <div className="container">
         <h2 className="section-title">Projects</h2>
         <div className="projects-carousel">
-          <Slider {...settings}>
+          <Slider key={slides} {...settings}>
             {projects.map((project) => (
               <div key={project.id} className="project-card-wrapper">
                 <div className="project-card">
@@ -98,14 +95,16 @@ const Projects = () => {
                       >
                         <FaGithub size={24} />
                       </a>
-                      <a
-                        href={project.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        title="Live Demo"
-                      >
-                        <FaExternalLinkAlt size={24} />
-                      </a>
+                      {project.demo && (
+                        <a
+                          href={project.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="Live Demo"
+                        >
+                          <FaExternalLinkAlt size={24} />
+                        </a>
+                      )}
                     </div>
                   </div>
                   <div className="project-content">

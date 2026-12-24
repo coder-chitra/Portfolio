@@ -120,3 +120,23 @@
         font-size: 1.2rem;
     }
 }
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: calc(100svh - 60px);
+        padding: 24px 0;
+    }
+
+    .hero-content {
+        overflow-wrap: anywhere;
+    }
+
+    .hero-code-block {
+        margin-left: 12px;
+    }
+
+    .hero-cta {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}

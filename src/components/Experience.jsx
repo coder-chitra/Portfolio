@@ -90,7 +90,7 @@ const Experience = () => {
                   <FaCalendar size={14} />
                   <span>{exp.duration}</span>
                 </div>
-                <p className="timeline-desc">{exp.description}</p>
+                <div className="timeline-desc">{exp.description}</div>
                 <div className="timeline-tech">
                   {exp.tech.map((tech, i) => (
                     <span key={i} className="tech-tag">

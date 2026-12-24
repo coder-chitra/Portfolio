@@ -116,3 +116,14 @@
         grid-template-columns: 1fr;
     }
 }
+@media (max-width: 768px) {
+    .about-section {
+        padding: 56px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

@@ -5,7 +5,7 @@
 
 .achievements-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 30px;
 }
 
@@ -53,6 +53,12 @@
     font-family: var(--font-mono);
     font-size: 0.85rem;
     color: var(--text-secondary);
+    flex-wrap: wrap;
+    row-gap: 4px;
+}
+
+.achievement-meta .date {
+    white-space: nowrap;
 }
 
 .org {
@@ -63,4 +69,19 @@
     color: var(--text-secondary);
     line-height: 1.6;
     font-size: 0.95rem;
+}
+@media (max-width: 768px) {
+    .achievements-section {
+        padding: 56px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .achievement-card {
+        padding: 20px;
+    }
+
+    .achievement-meta {
+        flex-wrap: wrap;
+    }
 }
